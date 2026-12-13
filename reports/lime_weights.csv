@@ -1,0 +1,49 @@
+Модель,Пример,Условие,Вес
+LightGBM,Обычная ошибка,odometer > 145063.00,-0.45953573266273096
+LightGBM,Обычная ошибка,fuel=gas,-0.22065912124509168
+LightGBM,Обычная ошибка,log_description_length > 8.09,0.18968577737352676
+LightGBM,Обычная ошибка,region=akron / canton,-0.18775037597534816
+LightGBM,Обычная ошибка,2015.00 < year <= 2019.00,0.18311537150569232
+LightGBM,Обычная ошибка,title_status=clean,0.16651635284765198
+LightGBM,Обычная ошибка,manufacturer=hyundai,-0.15501836743678482
+LightGBM,Обычная ошибка,model=santa fe,0.1457446555173868
+LightGBM,Сильная переоценка,model=lamborghini huracan,1.2406842538482823
+LightGBM,Сильная переоценка,odometer <= 67079.75,0.36902739521259836
+LightGBM,Сильная переоценка,cylinders=10 cylinders,0.36447385445603214
+LightGBM,Сильная переоценка,fuel=gas,-0.22384363564885557
+LightGBM,Сильная переоценка,log_description_length > 8.09,0.20319533199324039
+LightGBM,Сильная переоценка,age <= 7.00,0.20204453173089798
+LightGBM,Сильная переоценка,2015.00 < year <= 2019.00,0.19457860414414738
+LightGBM,Сильная переоценка,title_status=clean,0.17369334736275613
+LightGBM,Сильная недооценка,model=__unseen__,0.4376878062425903
+LightGBM,Сильная недооценка,year <= 2010.00,-0.42385498260303095
+LightGBM,Сильная недооценка,odometer <= 67079.75,0.37091410229370575
+LightGBM,Сильная недооценка,log_description_length <= 6.15,-0.3479495667137956
+LightGBM,Сильная недооценка,fuel=gas,-0.2330464220672266
+LightGBM,Сильная недооценка,cylinders=8 cylinders,0.20591192692441948
+LightGBM,Сильная недооценка,title_status=clean,0.17087047662509725
+LightGBM,Сильная недооценка,age > 16.00,-0.16119392575684086
+Ridge,Обычная ошибка,log_description_length > 8.09,1.5921258052746161
+Ridge,Обычная ошибка,5.34 < log_description_words <= 6.14,-0.507892585826114
+Ridge,Обычная ошибка,model=santa fe,0.4218275204634134
+Ridge,Обычная ошибка,long > -85.41,-0.33803435122193765
+Ridge,Обычная ошибка,fuel=gas,-0.30285449508304174
+Ridge,Обычная ошибка,manufacturer=hyundai,-0.28377713857519027
+Ridge,Обычная ошибка,transmission=automatic,-0.24751991819517308
+Ridge,Обычная ошибка,log_odometer > 11.88,-0.20685684478018948
+Ridge,Сильная переоценка,log_description_length > 8.09,1.5961845461775874
+Ridge,Сильная переоценка,log_description_words > 6.14,-1.3557226657217665
+Ridge,Сильная переоценка,type=convertible,0.4270243583615527
+Ridge,Сильная переоценка,log_odometer <= 11.11,0.3344066047080473
+Ridge,Сильная переоценка,fuel=gas,-0.2813873036914097
+Ridge,Сильная переоценка,transmission=manual,0.2508579544614786
+Ridge,Сильная переоценка,condition_missing=1,0.1756569111187832
+Ridge,Сильная переоценка,model=lamborghini huracan,-0.1272361846829984
+Ridge,Сильная недооценка,log_description_length <= 6.15,-1.8639735316627728
+Ridge,Сильная недооценка,log_description_words <= 4.36,1.5334513154876157
+Ridge,Сильная недооценка,type=coupe,0.3626293049620202
+Ridge,Сильная недооценка,log_odometer <= 11.11,0.3447714310874895
+Ridge,Сильная недооценка,fuel=gas,-0.32977770163989617
+Ridge,Сильная недооценка,transmission=manual,0.3279809623590255
+Ridge,Сильная недооценка,long <= -121.48,0.3262824871012526
+Ridge,Сильная недооценка,cylinders=8 cylinders,0.21865315807219882
